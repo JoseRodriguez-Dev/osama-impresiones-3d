@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Centro de Ayuda - Osama Impresiones 3D</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" aria-label="Osama Impresiones 3D">
+        <img src="img/logo.png" alt="Osama Impresiones 3D" class="logo-img" onerror="this.style.display='none';" />
+        <span class="logo-text">OSAMA IMPRESIONES 3D</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="quienes-somos.html" class="nav-link">Quiénes Somos</a></li>
+        <li><a href="index.html#cotizar" class="nav-link">Cotizar</a></li>
+        <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+        <li><a href="ayuda.html" class="nav-link active">Ayuda</a></li>
+      </ul>
+      <a href="index.html#contacto" class="btn-contact">Contáctanos</a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="quienes-somos.html" class="nav-link">Quiénes Somos</a>
+      <a href="index.html#cotizar" class="nav-link">Cotizar</a>
+      <a href="servicios.html" class="nav-link">Servicios</a>
+      <a href="ayuda.html" class="nav-link active">Ayuda</a>
+      <a href="index.html#contacto" class="btn-contact mobile-contact">Contáctanos</a>
+    </div>
+  </nav>
+  <main>
+    <section class="page-hero"><div class="container"><h1>Centro de <span class="accent">ayuda</span></h1><p>Resolvemos tus dudas durante el proceso de diseño e impresión 3D.</p></div></section>
+    <section class="section faq-section"><div class="container faq-grid"><aside><h2>Preguntas <span class="accent">frecuentes</span></h2><p>Encuentra información rápida sobre materiales, tiempos y desarrollo de proyectos.</p><a href="index.html#contacto" class="btn-secondary">Contáctanos</a></aside><div class="faq-list">
+      <article class="faq-item open"><button class="faq-question"><span>¿Qué materiales utilizan?</span><span class="faq-icon">−</span></button><div class="faq-answer"><p>Trabajamos con PLA, PETG y resina, eligiendo la mejor opción según resistencia, detalle y acabado requerido.</p></div></article>
+      <article class="faq-item"><button class="faq-question"><span>¿Pueden diseñar una pieza desde cero?</span><span class="faq-icon">+</span></button><div class="faq-answer"><p>Sí. Podemos crear tu pieza desde una idea, boceto o referencia visual.</p></div></article>
+      <article class="faq-item"><button class="faq-question"><span>¿Cuánto tarda un proyecto?</span><span class="faq-icon">+</span></button><div class="faq-answer"><p>Depende de la complejidad. Un proyecto sencillo puede tomar 2 a 3 días hábiles; uno más complejo puede tomar entre 5 y 10 días.</p></div></article>
+      <article class="faq-item"><button class="faq-question"><span>¿Puedo enviar mi propio archivo 3D?</span><span class="faq-icon">+</span></button><div class="faq-answer"><p>Sí. Aceptamos archivos STL, OBJ y 3MF, y te avisamos si necesitan ajustes.</p></div></article>
+      <article class="faq-item"><button class="faq-question"><span>¿Realizan envíos?</span><span class="faq-icon">+</span></button><div class="faq-answer"><p>Sí, realizamos envíos en Colombia y entregas personales en Soacha y sectores cercanos.</p></div></article>
+    </div></div></section>
+    <section class="cta-section"><div class="cta-content"><div><h2>¿No encontraste tu <span class="accent">respuesta</span>?</h2><p>Contáctanos directamente y resolveremos tus dudas.</p><a href="index.html#contacto" class="btn-primary">Contáctanos</a></div><div class="cta-mark">?</div></div></section>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="img/logo.png" alt="Osama Impresiones 3D" class="footer-logo-img" onerror="this.style.display='none';" />
+          <strong>OSAMA IMPRESIONES 3D</strong>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#">Términos y condiciones</a></li>
+          <li><a href="#">Políticas de privacidad</a></li>
+          <li><a href="quienes-somos.html">Nosotros</a></li>
+        </ul>
+      </div>
+      <div class="footer-center">
+        <img src="img/logo.png" alt="Logo Osama" class="footer-mascot-img" onerror="this.style.display='none';" />
+        <p>© 2026 OSAMA IMPRESIONES 3D</p>
+      </div>
+      <div class="footer-social">
+        <div class="social-icons">
+          <a href="#" class="social-icon" title="WhatsApp">W</a>
+          <a href="#" class="social-icon" title="Facebook">f</a>
+          <a href="#" class="social-icon" title="Instagram">IG</a>
+        </div>
+        <p>(+57) 304 645 8349</p>
+        <p>Cundinamarca, Soacha</p>
+        <p>Colombia</p>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
