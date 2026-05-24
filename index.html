@@ -8,8 +8,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
+
+ <!-- NAVBAR -->
+
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="index.html" class="nav-logo" aria-label="Osama Impresiones 3D">
@@ -28,6 +32,9 @@
         <span></span><span></span><span></span>
       </button>
     </div>
+
+ <!-- NAVBAR MOVIL -->    
+
     <div class="mobile-menu" id="mobileMenu">
       <a href="index.html" class="nav-link active">Inicio</a>
       <a href="quienes-somos.html" class="nav-link">Quiénes Somos</a>
@@ -36,36 +43,39 @@
       <a href="ayuda.html" class="nav-link">Ayuda</a>
       <a href="index.html#contacto" class="btn-contact mobile-contact">Contáctanos</a>
     </div>
+
+ <!-- SLIDER INICIO  -->  
+
   </nav>
   <main>
     <section class="hero-slider" id="heroSlider">
       <article class="slide active">
         <div class="slide-overlay"></div>
-        <div class="slide-scene"><div class="printer-anim"><span></span><span></span><span></span></div></div>
+        <div class="slide-scene"><div class="slide-scene"><img src="img/img_slide_1.png" alt="Modelo 3D" class="hero-slide-img"></div></div>
         <div class="slide-content">
-          <span class="eyebrow">Precisión profesional</span>
-          <h1>Convertimos tus ideas en <span class="accent">diseños 3D</span> personalizados</h1>
-          <p>Diseñamos e imprimimos modelos 3D personalizados con alta precisión, rapidez y acabados profesionales.</p>
+          <span class="eyebrow">Creatividad sin limites</span>
+          <h1>Convertimos tus ideas en <span class="accent">diseños 3D personalizados</span></h1>
+          <p>Diseñamos e imprimimos <span class="accent">modelos 3D personalizados</span> con alta precisión, rapidez y acabados profesionales.</p>
           <div class="actions"><a href="#cotizar" class="btn-primary">Solicitar cotización</a><a href="servicios.html" class="btn-secondary">Ver servicios</a></div>
         </div>
       </article>
       <article class="slide">
         <div class="slide-overlay teal"></div>
-        <div class="slide-scene"><div class="wire-shape"></div></div>
+        <div class="slide-scene"><div class="slide-scene"><img src="img/img_slide_2.png" alt="Modelo 3D" class="hero-slide-img"></div></div>
         <div class="slide-content">
-          <span class="eyebrow">Diseño digital</span>
-          <h1>Modelado y <span class="accent">diseño 3D</span> a tu medida</h1>
-          <p>Transformamos ideas, bocetos y referencias en modelos 3D digitales listos para imprimir.</p>
+          <span class="eyebrow">Eventos inolvidables</span>
+          <h1>Creamos detalles para tus<span class="accent">fiestas y reuniones</span></h1>
+          <p>Diseñamos e imprimimos piezas únicas para cumpleaños, celebraciones, empresas y ocasiones especiales.</p>
           <div class="actions"><a href="servicios.html" class="btn-primary">Conocer más</a><a href="#contacto" class="btn-secondary">Contáctanos</a></div>
         </div>
       </article>
       <article class="slide">
         <div class="slide-overlay dark"></div>
-        <div class="slide-scene"><div class="cube-shape"></div></div>
+        <div class="slide-scene"><div class="slide-scene"><img src="img/img_slide_3.png" alt="Modelo 3D" class="hero-slide-img"></div></div>
         <div class="slide-content">
-          <span class="eyebrow">Acabado final</span>
-          <h1>Acabados y <span class="accent">pintura profesional</span></h1>
-          <p>Lijado, ensamblaje y pintura para lograr piezas detalladas con una apariencia premium.</p>
+          <span class="eyebrow">Mi amigo fiel</span>
+          <h1>Convertimos <span class="accent">Tu mascota</span> en una figura unica</h1>
+          <p>Transformamos fotos de tus mascotas en modelos 3D personalizados con gran nivel de detalle.</p>
           <div class="actions"><a href="servicios.html#acabados" class="btn-primary">Ver acabados</a><a href="#cotizar" class="btn-secondary">Cotizar</a></div>
         </div>
       </article>
@@ -74,36 +84,53 @@
       <div class="slider-dots" id="sliderDots"><button class="sdot active" data-slide="0"></button><button class="sdot" data-slide="1"></button><button class="sdot" data-slide="2"></button></div>
     </section>
 
-    <section class="brands"><div class="brands-list"><span>CREALITY</span><span>ANYCUBIC</span><span>ELEGOO</span><span>Sketchfab</span><span>extrudr</span><span>CREALITY</span><span>ANYCUBIC</span><span>ELEGOO</span></div></section>
+    <!-- EMPRESAS IMPRESION 3D  -->
+
+    <section class="brands" aria-label="Marcas y referencias">
+      <div class="brands-track">
+        <div class="brands-list">
+          <span>CREALITY</span><span>ANYCUBIC</span><span>ELEGOO</span><span>SKETCHFAB</span><span>EXTRUDR</span><span>PRUSA</span><span>BAMBU LAB</span><span>FUSION 360</span>
+        </div>
+        <div class="brands-list" aria-hidden="true">
+          <span>CREALITY</span><span>ANYCUBIC</span><span>ELEGOO</span><span>SKETCHFAB</span><span>EXTRUDR</span><span>PRUSA</span><span>BAMBU LAB</span><span>FUSION 360</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORQUE ELEGIRNOS -->
 
     <section class="section why-us">
       <div class="container">
         <h2>¿Por qué <span class="accent">elegirnos</span>?</h2>
-        <p class="section-sub">Combinamos creatividad, precisión y tecnología para transformar ideas en piezas 3D únicas y funcionales.</p>
+        <p class="section-sub">Combinamos creatividad, precisión y tecnología para transformar ideas en <span class="accent">piezas 3D únicas y funcionales.</span></p>
         <div class="cards-grid">
-          <article class="card"><span class="card-icon">01</span><h3>Impresión de alta precisión</h3><p>Obtenemos piezas detalladas, resistentes y con excelentes acabados.</p></article>
-          <article class="card"><span class="card-icon">02</span><h3>Diseños personalizados</h3><p>Creamos modelos adaptados a las necesidades de cada cliente.</p></article>
-          <article class="card"><span class="card-icon">03</span><h3>Entrega rápida</h3><p>Optimizamos el proceso sin comprometer la calidad del resultado.</p></article>
-          <article class="card"><span class="card-icon">04</span><h3>Asesoría completa</h3><p>Te acompañamos desde la idea inicial hasta la impresión final.</p></article>
+          <article class="card"><span class="card-icon"><i class="fa-solid fa-print"></i></span><h3>Impresión de alta precisión</h3><p>Obtenemos piezas detalladas, resistentes y con excelentes acabados.</p></article>
+          <article class="card"><span class="card-icon"><i class="fa-solid fa-cube" style="color: rgb(57, 255, 135);"></i></span><h3>Diseños personalizados</h3><p>Creamos modelos adaptados a las necesidades de cada cliente.</p></article>
+          <article class="card"><span class="card-icon"><i class="fa-solid fa-clock" style="color: rgb(57, 255, 135);"></i></span><h3>Entrega rápida</h3><p>Optimizamos el proceso sin comprometer la calidad del resultado.</p></article>
+          <article class="card"><span class="card-icon"><i class="fa-solid fa-comment" style="color: rgb(57, 255, 135);"></i></span><h3>Asesoría completa</h3><p>Te acompañamos desde la idea inicial hasta la impresión final.</p></article>
         </div>
       </div>
     </section>
+
+    <!-- NUESTROS SERVICIOS -->
 
     <section class="section services-preview">
       <div class="container">
         <h2>Nuestros <span class="accent">servicios</span></h2>
         <p class="section-sub">Soluciones personalizadas desde el diseño 3D hasta la pieza final.</p>
         <div class="services-grid">
-          <article class="service-card"><div class="service-img">01</div><h3>Impresión 3D personalizada</h3><p>Fabricamos piezas y modelos con materiales y acabados profesionales.</p></article>
-          <article class="service-card"><div class="service-img">02</div><h3>Modelado y diseño 3D</h3><p>Diseñamos modelos desde cero a partir de ideas, bocetos o referencias.</p></article>
-          <article class="service-card"><div class="service-img">03</div><h3>Prototipos funcionales</h3><p>Creamos prototipos rápidos para pruebas, emprendimientos e innovación.</p></article>
-          <article class="service-card"><div class="service-img">04</div><h3>Acabados y pintura</h3><p>Realizamos lijado, pintura y personalización para mejorar cada pieza.</p></article>
+          <article class="service-card"><div class="service-img"><img src="img/img_services_1.jpg" alt="Servicios" class="service-card-img"></div><h3>Impresión 3D personalizada</h3><p>Fabricamos piezas y modelos con materiales y acabados profesionales.</p></article>
+          <article class="service-card"><div class="service-img"><img src="img/img_services_2.jpg" alt="Servicios" class="service-card-img"></div><h3>Modelado y diseño 3D</h3><p>Diseñamos modelos desde cero a partir de ideas, bocetos o referencias.</p></article>
+          <article class="service-card"><div class="service-img"><img src="img/img_services_3.jpg" alt="Servicios" class="service-card-img"></div><h3>Prototipos funcionales</h3><p>Creamos prototipos rápidos para pruebas, emprendimientos e innovación.</p></article>
+          <article class="service-card"><div class="service-img"><img src="img/img_services_4.jpg" alt="Servicios" class="service-card-img"></div><h3>Acabados y pintura</h3><p>Realizamos lijado, pintura y personalización para mejorar cada pieza.</p></article>
         </div>
         <div class="center-btn"><a href="servicios.html" class="btn-primary">Ver todos los servicios</a></div>
       </div>
     </section>
 
-    <section class="cta-section" id="cotizar"><div class="cta-content"><div><h2>Comienza tu <span class="accent">proyecto 3D</span> con nosotros</h2><p>Diseños personalizados, asesoría profesional y soluciones 3D adaptadas a tus proyectos.</p><a href="#contacto" class="btn-primary">Contáctanos</a></div><div class="cta-mark">3D</div></div></section>
+    <!-- CONTACTANOS -->
+
+    <section class="cta-section" id="cotizar"><div class="cta-content"><div><h2>Comienza tu <span class="accent">proyecto 3D</span> con nosotros</h2><p>Diseños personalizados, asesoría profesional y soluciones 3D adaptadas a tus proyectos.</p><a href="#contacto" class="btn-primary">Contáctanos</a></div><div class="cta-mark"><i class="fa-solid fa-phone" style="color: rgb(57, 255, 135);"></i></div></div></section>
 
     <section class="section contact-section" id="contacto">
       <div class="container">
@@ -115,13 +142,15 @@
         </div>
       </div>
     </section>
+
+    <!-- PIE DE PAGINA -->
+
   </main>
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand">
         <div class="footer-logo-row">
-          <img src="img/logo.png" alt="Osama Impresiones 3D" class="footer-logo-img" onerror="this.style.display='none';" />
-          <strong>OSAMA IMPRESIONES 3D</strong>
+
         </div>
         <ul class="footer-links">
           <li><a href="#">Términos y condiciones</a></li>

@@ -10,6 +10,9 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+
+   <!-- NAVBAR -->
+
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="index.html" class="nav-logo" aria-label="Osama Impresiones 3D">
@@ -28,7 +31,10 @@
         <span></span><span></span><span></span>
       </button>
     </div>
-    <div class="mobile-menu" id="mobileMenu">
+
+     <!-- NAVBAR MOVIL -->
+    
+     <div class="mobile-menu" id="mobileMenu">
       <a href="index.html" class="nav-link">Inicio</a>
       <a href="quienes-somos.html" class="nav-link">Quiénes Somos</a>
       <a href="index.html#cotizar" class="nav-link">Cotizar</a>
@@ -37,19 +43,80 @@
       <a href="index.html#contacto" class="btn-contact mobile-contact">Contáctanos</a>
     </div>
   </nav>
+
+    <!-- SERVICIOS-->
+
   <main>
-    <section class="page-hero"><div class="container"><h1>Nuestros <span class="accent">servicios</span></h1><p>Soluciones de impresión 3D diseñadas para tus necesidades.</p></div></section>
-    <section class="section service-detail"><div class="container split"><div class="visual-panel">01</div><div><h2>Diseño e impresión 3D a medida</h2><p class="accent-text">Diseños personalizados creados con tecnología y precisión profesional.</p><p>Transformamos ideas en piezas reales con calidad, acompañamiento y acabados profesionales.</p><a href="index.html#contacto" class="btn-primary">Solicitar servicio</a></div></div></section>
-    <section class="section service-detail alt"><div class="container split reverse"><div><h2>Modelado y diseño 3D</h2><p class="accent-text">Convertimos ideas y referencias en modelos listos para impresión.</p><p>Creamos modelos personalizados para prototipos, objetos decorativos y proyectos funcionales.</p><a href="index.html#contacto" class="btn-secondary">Solicitar servicio</a></div><div class="visual-panel">02</div></div></section>
-    <section class="section service-detail"><div class="container split"><div class="visual-panel">03</div><div><h2>Desarrollo de prototipos</h2><p class="accent-text">Prototipos rápidos para validar y desarrollar proyectos.</p><p>Fabricamos modelos funcionales para pruebas, emprendimientos y soluciones innovadoras.</p><a href="index.html#contacto" class="btn-primary">Solicitar servicio</a></div></div></section>
-    <section class="section service-detail alt" id="acabados"><div class="container split reverse"><div><h2>Acabados y pintura profesional</h2><p class="accent-text">Mejoramos cada pieza con apariencia profesional.</p><p>Realizamos lijado, ensamblaje, preparación, pintura y personalización según cada proyecto.</p><a href="index.html#contacto" class="btn-secondary">Solicitar servicio</a></div><div class="visual-panel">04</div></div></section>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Nuestros <span class="accent">servicios</span></h1>
+        <p>Soluciones de impresión 3D diseñadas para tus necesidades.</p>
+      </div>
+    </section>
+
+    <section class="section service-detail">
+      <div class="container split">
+        <div class="visual-panel">
+          <img src="./img/img_services_1.jpg" alt="Impresión 3D personalizada" class="service-card-img">
+        </div>
+        <div>
+          <h2>Diseño e impresión 3D a medida</h2>
+          <p class="accent-text">Diseños personalizados creados con tecnología y precisión profesional.</p>
+          <p>Transformamos ideas en piezas reales con calidad, acompañamiento y acabados profesionales.</p>
+          <a href="index.html#contacto" class="btn-primary">Solicitar servicio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section service-detail alt">
+      <div class="container split reverse">
+        <div>
+          <h2>Modelado y diseño 3D</h2>
+          <p class="accent-text">Convertimos ideas y referencias en modelos listos para impresión.</p>
+          <p>Creamos modelos personalizados para prototipos, objetos decorativos y proyectos funcionales.</p>
+          <a href="index.html#contacto" class="btn-secondary">Solicitar servicio</a>
+        </div>
+        <div class="visual-panel">
+          <img src="./img/img_services_2.jpg" alt="Modelado y diseño 3D" class="service-card-img">
+        </div>
+      </div>
+    </section>
+
+    <section class="section service-detail">
+      <div class="container split">
+        <div class="visual-panel">
+          <img src="./img/img_services_3.jpg" alt="Desarrollo de prototipos 3D" class="service-card-img">
+        </div>
+        <div>
+          <h2>Desarrollo de prototipos</h2>
+          <p class="accent-text">Prototipos rápidos para validar y desarrollar proyectos.</p>
+          <p>Fabricamos modelos funcionales para pruebas, emprendimientos y soluciones innovadoras.</p>
+          <a href="index.html#contacto" class="btn-primary">Solicitar servicio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section service-detail alt" id="acabados">
+      <div class="container split reverse">
+        <div>
+          <h2>Acabados y pintura profesional</h2>
+          <p class="accent-text">Mejoramos cada pieza con apariencia profesional.</p>
+          <p>Realizamos lijado, ensamblaje, preparación, pintura y personalización según cada proyecto.</p>
+          <a href="index.html#contacto" class="btn-secondary">Solicitar servicio</a>
+        </div>
+        <div class="visual-panel">
+          <img src="./img/img_services_4.jpg" alt="Acabados y pintura profesional" class="service-card-img">
+        </div>
+      </div>
+    </section>
   </main>
+
+    <!-- PIE DE PAGINA -->
+
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand">
         <div class="footer-logo-row">
-          <img src="img/logo.png" alt="Osama Impresiones 3D" class="footer-logo-img" onerror="this.style.display='none';" />
-          <strong>OSAMA IMPRESIONES 3D</strong>
         </div>
         <ul class="footer-links">
           <li><a href="#">Términos y condiciones</a></li>
